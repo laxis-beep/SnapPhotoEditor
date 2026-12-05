@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> snap photo editor </title>
+    <link rel="icon" href="assets/imgs/snap-photo-editor-logo.png">
+    <link rel="stylesheet" href="style4.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header class="Logo">
+   <div class="navigation">
+      <a href="#"> <img src="assets/imgs/snap-photo-editor-logo.png" width="110"></a>
+      <ul>
+         <li><a href="#" data-open="aboutModal">About</a></li>
+          <li><a href="#" data-open="helpModal">Help</a></li>
+      </ul>
+   </div>
+</header>
+
+
+<div class="para" align="center">
+<h2> Make Your Design</h2>
+<p>Adjust the tonal range of your images and edit them to your own taste</p>
+</div>
+
+
+
+<div class="container">
+   <div class="img">
+      <div class="img-box">
+         <img  id="img">
+         <canvas id="canvas"></canvas>
+      </div>
+      <div class="upload">
+         <label for="upload">Select an image</label>
+         <input type="file" id="upload">
+      </div>
+   </div>
+
+
+
+   <div class="filters">
+      <ul>
+         <li>
+            <label for="saturate">Saturate</label>
+            <input type="range" id="saturate" min="0" max="200" value="100">
+         </li>
+
+           <li>
+            <label for="contrast">Contrast</label>
+            <input type="range" id="contrast" min="0" max="200" value="100">
+         </li>
+
+          <li>
+            <label for="brightness">Brightness</label>
+            <input type="range" id="brightness" min="0" max="200" value="100">
+         </li>
+
+         <li>
+            <label for="sepia">Sepia</label>
+            <input type="range" id="sepia" min="0" max="200" value="0">
+         </li>
+
+         <li>
+            <label for="grayscale">Grayscale</label>
+            <input type="range" id="grayscale" step="0.1" min="0" max="1" value="0">
+         </li>
+
+          <li>
+            <label for="blur">Blur</label>
+            <input type="range" id="blur" step="0.1" min="0" max="10" value="0">
+         </li>
+
+          <li>
+            <label for="huerotate">Hue Rotate</label>
+            <input type="range" id="huerotate"  min="0" max="350" value="0">
+         </li>
+         <li>
+            <a download="image" id="download">Download</a>
+            <span onclick="ResetValue()"> Reset</span>
+         </li>
+      </ul>
+   </div>
+</div>
+<hr>
+<div class="alabout">
+   <div class="box-inside-alabout">
+<p>Our <strong>SnapPhotoEditor</strong> website lets you download images and edit them easily however you like, with full control over saturation and color balance, on both mobile devices and computers.</p>
+   </div>
+</div>
+
+
+<footer class="footer">
+<p class="footer-title">
+   @Copyright 2026
+</p>
+<span class="span2">@SnapPhotoEditor</span>
+</footer>
+
+
+
+    <script src="main3.js"></script>
+</body>
+</html>
